@@ -142,7 +142,7 @@ $$\text{10A}_{16} = 1 \cdot 16^2 + 0 \cdot 16^1 + 10 \cdot 16^0 = 256 + 0 + 10 =
 
 <img width="985" height="117" alt="изображение" src="https://github.com/user-attachments/assets/237ade69-fcba-4897-be6d-cde800701b8b" />
 
-[файл task10.c]([./task10.c](https://github.com/HolyFlou/MKR/blob/main/task10.c))
+[./task10.c](https://github.com/HolyFlou/MKR/blob/main/task10.c)
 
 В цій частині коду зчитується необхідний розмір масиву з консолі та виділяється під нього динамічна пам'ять за допомогою функції `malloc`:
 
@@ -191,7 +191,7 @@ free(arr);
 
 <img width="995" height="153" alt="изображение" src="https://github.com/user-attachments/assets/89c5c8e8-ed10-4602-8bee-f232d9171ca4" />
 
-[файл task11.c]([./task11.c](https://github.com/HolyFlou/MKR/blob/main/task11.c))
+[./task11.c](https://github.com/HolyFlou/MKR/blob/main/task11.c)
 
 В цій частині коду оголошуються три змінні типу `unsigned int` для зберігання довжин відрізків та зчитуються їхні значення з клавіатури:
 
@@ -224,7 +224,7 @@ if (x > 0 && y > 0 && z > 0 && (x + y > z) && (x + z > y) && (y + z > x)) {
 
 <img width="944" height="216" alt="изображение" src="https://github.com/user-attachments/assets/42d033d5-8f0c-4e04-ac82-9932868c5dc0" />
 
-[файл task12.c]([./task12.c](https://github.com/HolyFlou/MKR/blob/main/task12.c))
+[./task12.c](https://github.com/HolyFlou/MKR/blob/main/task12.c)
 
 В цій частині коду реалізується функція `calc`, яка приймає аргумент `x` типу `double` і повертає значення типу `double` відповідно до заданих умов:
 
